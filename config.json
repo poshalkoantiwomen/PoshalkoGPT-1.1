@@ -1,0 +1,30 @@
+{
+  "name": "PoshalkoGPT",
+  "version": "1.1",
+  "architecture": "decoder-only transformer",
+  "params_total": 2557632,
+  "params_non_embedding": 1771200,
+  "vocab_size": 4096,
+  "n_layer": 4,
+  "n_head": 6,
+  "d_model": 192,
+  "ctx_len": 256,
+  "positional_encoding": "RoPE",
+  "normalization": "RMSNorm",
+  "activation": "SwiGLU",
+  "tie_weights": true,
+  "tokenizer": "byte-level BPE, 4096 tokens, trained on the corpus",
+  "training": {
+    "tokens": 30290995,
+    "corpus": "ru.wikipedia (20231101.ru), ~157 MB of text",
+    "steps": 8000,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "val_loss": 3.239,
+    "train_loss": 3.0058,
+    "hardware": "1x NVIDIA RTX 4060 Ti, ~6 min"
+  },
+  "license": "Apache-2.0",
+  "copyright": "2025-2026, poshalko_antiwomen"
+}
